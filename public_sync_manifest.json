@@ -1,0 +1,13 @@
+﻿{
+    "package_name":  "twincat-st-doc-generator",
+    "package_version":  "0.1.0",
+    "release_name":  "twincat-st-doc-generator-0.1.0",
+    "source_ref":  "HEAD",
+    "source_commit":  "944189c7cab3349fe6fbaafa3ee8099bf42c6d16",
+    "synced_at":  "2026-03-30T16:48:20+02:00",
+    "source_release_root":  "C:\\Users\\Davide\\Documents\\Python Scripts\\TwinCAT-ST-Documentation-Generator\\output\\releases\\twincat-st-doc-generator-0.1.0",
+    "private_repository":  "C:\\Users\\Davide\\Documents\\Python Scripts\\TwinCAT-ST-Documentation-Generator",
+    "public_repository":  "C:\\Users\\Davide\\Documents\\Python Scripts\\TwinCAT-Documentation-Generator-public",
+    "semantic_runtime_mode":  "tool-native",
+    "release_positioning":  "internal-tooling-first"
+}

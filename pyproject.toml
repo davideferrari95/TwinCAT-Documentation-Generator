@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=80,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twincat-st-doc-generator"
+dynamic = ["version"]
+description = "Windows-first TwinCAT Structured Text documentation generator with Sphinx publishing support."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Davide Ferrari"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Documentation",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = [
+    "sphinx>=8.2,<9",
+    "sphinx-rtd-theme>=3.0,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9",
+]
+
+[project.scripts]
+twincat-docs-generator = "twincat_docs_generator.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "twincat_docs_generator.PACKAGE_VERSION"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["twincat_docs_generator*"]
+namespaces = false

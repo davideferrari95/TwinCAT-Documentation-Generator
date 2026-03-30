@@ -1,0 +1,51 @@
+# Python Cache And Bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Tooling Cache
+.mypy_cache/
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build And Distribution
+build/
+dist/
+*.egg-info/
+output/
+
+# Static Site Output
+site/
+
+# Local Environment Files
+.env
+.env.*
+
+# IDE And Editor Files
+.vscode/
+.idea/
+
+# Windows Noise
+Thumbs.db
+Desktop.ini
+
+# Generic Logs
+*.log
+
+# Local Personal Notes
+ToDo.txt
+
+# Temporary Local Workspace
+.temp/

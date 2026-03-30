@@ -1,0 +1,50 @@
+﻿{
+    "release_label":  "twincat-st-doc-generator-0.1.0",
+    "source_ref":  "HEAD",
+    "source_commit":  "944189c7cab3349fe6fbaafa3ee8099bf42c6d16",
+    "exported_at":  "2026-03-30T16:48:11+02:00",
+    "export_root":  "C:\\Users\\Davide\\Documents\\Python Scripts\\TwinCAT-ST-Documentation-Generator\\output\\releases\\twincat-st-doc-generator-0.1.0\\publishable_tree",
+    "excluded_relative_paths":  [
+                                    "AGENTS.md",
+                                    ".gitmodules",
+                                    "doc/README.md",
+                                    "doc/Backlog.md",
+                                    "doc/Roadmap.md",
+                                    "doc/Programming_Style_Guide.md",
+                                    "doc/project_sphinx",
+                                    "doc/technical",
+                                    "example",
+                                    "reference",
+                                    "scripts/build_examples.ps1",
+                                    "scripts/build_one_example.ps1",
+                                    "scripts/open_example_html.ps1",
+                                    "scripts/prepare_publishable_branch.ps1"
+                                ],
+    "removed_relative_paths":  [
+                                   "AGENTS.md",
+                                   ".gitmodules",
+                                   "doc/README.md",
+                                   "doc/Backlog.md",
+                                   "doc/Roadmap.md",
+                                   "doc/Programming_Style_Guide.md",
+                                   "doc/project_sphinx",
+                                   "doc/technical",
+                                   "example",
+                                   "reference",
+                                   "scripts/build_examples.ps1",
+                                   "scripts/build_one_example.ps1",
+                                   "scripts/open_example_html.ps1",
+                                   "scripts/prepare_publishable_branch.ps1"
+                               ],
+    "exported_file_count":  33,
+    "retained_release_surface":  [
+                                     "README.md",
+                                     "LICENSE",
+                                     "pyproject.toml",
+                                     "requirements.txt",
+                                     "run_generator.py",
+                                     "src/",
+                                     "tests/",
+                                     "doc/guide/project_usage_guide.md"
+                                 ]
+}
